@@ -1,0 +1,8 @@
+.trip-image {
+    width: 80%; /* Adjust width */
+    max-width: 400px; /* Prevent it from being too large */
+    height: auto; /* Maintain aspect ratio */
+    border-radius: 10px; /* Optional: Rounded corners */
+  }
+  
+  
